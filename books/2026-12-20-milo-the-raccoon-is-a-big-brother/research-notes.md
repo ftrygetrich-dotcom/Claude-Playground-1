@@ -1,0 +1,7 @@
+# Research Notes
+
+Quick scan of current KDP/children's-book market commentary (KDP Builder, BookCoverLab, 100 Scope Notes "bestselling children's books of 2025") points to social-emotional-learning (SEL) picture books as one of the strongest demand/quality overlaps right now, with specific sub-niches called out repeatedly: big-feelings/bedtime books, first-day-of-school anxiety, and new-baby-sibling adjustment stories for ages 3-6. The prior book in this repo ("Pip the Snail Takes His Time") already covers patience/bedtime/garden-animal ground, so this run picks a different SEL sub-niche to avoid overlap: becoming a big sibling.
+
+**Concept chosen:** *Milo the Raccoon Is a Big Brother* — a young raccoon has a new baby sister and feels a confusing mix of excitement, jealousy, and worry that he's "too big" to be loved the same way. Through small moments (reading to the baby, a wobbly block tower, a goodnight hug), Milo discovers his heart simply grew bigger to fit two. It uses a warm repeating refrain ("My heart just grew a little more") as the read-aloud hook, which toddlers/preschoolers love to chime in on, and lands on a reassuring, non-moralizing ending.
+
+This is fresh ground for the catalog (no sibling/family-change title yet), matches documented demand for SEL + new-sibling books for 3-8 year-olds, and gives a single, visually simple, consistent character (a raccoon in blue overalls) that's easy to render consistently across 26 illustrations.
