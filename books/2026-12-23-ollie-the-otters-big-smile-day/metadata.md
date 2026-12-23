@@ -1,0 +1,103 @@
+# KDP Metadata Package — Ollie the Otter's Big Smile Day
+
+## Nothing has been submitted anywhere
+This is a draft production package only. No files have been uploaded to KDP, Canva's publish/share
+features, or any other external platform. A human must review everything in this folder and
+publish manually via KDP.
+
+## Image generation note
+Canva's AI image generation tool (`mcp__Canva__generate-image`) returned **"Your team admin has
+disabled this tool"** on both the initial attempt and the retry — the same persistent
+account-level block hit on the previous run (2026-12-22). Rather than repeat a placeholder-only
+book, this run built the full set of 26 interior illustrations plus the cover **programmatically
+with Pillow** (Python), in a consistent flat warm-cartoon style, following the precedent set by
+the 2026-07-30 "Pip the Snail" book (also built this way when Canva was unavailable). The book is
+therefore fully illustrated and print-ready as delivered — no placeholders.
+- Interior illustrations: **26 / 26** produced successfully.
+- Cover illustration: **1 / 1** produced successfully.
+- See `cover-brief.md` for the wraparound-cover math and a Canva-based alternative if a human
+  prefers to redo the cover once the Canva tool is re-enabled.
+
+**Recommendation to the human publisher / admin:** Canva's AI image tool has now been blocked for
+two consecutive runs (2026-12-22 and 2026-12-23). If future runs are meant to use Canva art rather
+than programmatic illustration, the team admin will need to re-enable
+`mcp__Canva__generate-image` for this account.
+
+## Title / Subtitle
+- **Title:** Ollie the Otter's Big Smile Day
+- **Subtitle:** A Jumpy-Tummy Story About First Dentist Visits
+
+## Age range
+3-8 years (preschool through early elementary)
+
+## Amazon description (draft, well under 4,000 characters)
+Ollie the otter loves to smile — at breakfast, at bath time, at everyone on the river. But when
+Mama Otter says it's Tooth Check-Up Day, Ollie's big smile wobbles. What even *is* a dentist? Will
+it be scary?
+
+With a simple trick — "Open wide, count to five!" — and his lucky blue pebble tucked in his paw,
+Ollie makes his way to Dr. Beaver's cozy Tooth Hut by the river. There, a kind beaver dentist, a
+tickly mirror, a friendly hedgehog, and a brand-new toothbrush turn Ollie's wobbly tummy into a
+proud one. He even discovers that his wiggly front tooth is almost ready to fall out — and that
+night, it finally does!
+
+A warm, read-aloud story with a real, usable calming trick for little ones facing their first
+dentist visit (or any big first-time checkup), "Ollie the Otter's Big Smile Day" gives kids a
+gentle, concrete way to understand what to expect and the reassurance that new things — and new
+teeth — are nothing to be afraid of.
+
+Perfect for:
+- Children getting ready for their first trip to the dentist
+- Parents and caregivers looking for a social-emotional-learning story about first-time checkup
+  jitters and simple self-soothing tricks (deep breaths, counting, a comfort object)
+- Bedtime reading or "big day tomorrow" reassurance reading
+- Kids who are excited (or nervous) about losing their first tooth
+
+Ages 3-8. 26 full-color pages. A sweet, satisfying ending with no scary moments — just a big,
+brave, gap-toothed smile.
+
+## 7 KDP keywords
+1. first dentist visit book for kids
+2. losing first tooth picture book
+3. children's book about trying new things
+4. social emotional learning picture book
+5. otter picture book for kids
+6. toddler book about feeling nervous
+7. read aloud bedtime story ages 3-8
+
+## 2 category suggestions
+1. Children's Books > Growing Up & Facts of Life > Health > Dental Care
+2. Children's Books > Emotions & Feelings
+
+## Suggested list price
+$9.99 (paperback, 8.5x8.5in full-color, 26 pages) — in line with comparable KDP full-color
+picture books of similar page count and trim size.
+
+## Trim size, page count, spine width
+- Trim: 8.5 x 8.5 in square, full bleed
+- Page count: 26 (including title page and End page)
+- Spine width: 26 x 0.002252in = 0.0586in (color interior, white paper)
+
+## Image status
+- Interior illustrations: 26 / 26 succeeded (Pillow-generated, flat warm-cartoon style)
+- Cover illustration: 1 / 1 succeeded (Pillow-generated, same style)
+
+## AI-content disclosure
+Both the story text and the illustrations in this book were AI-generated. **The human publisher
+must tick the AI-content disclosure box when uploading to KDP** and follow Amazon's current
+AI-content disclosure requirements at time of publishing.
+
+## Explicit note
+**Nothing in this package has been submitted, published, or uploaded anywhere.** This is a
+complete draft ready for human review. A person must check the story, art, and metadata, then
+publish manually via KDP if they choose to.
+
+## Tooling used
+- Story/text: written directly as markdown (`story.md`).
+- Illustrations: original programmatic flat-cartoon-style art, generated by Claude with Pillow
+  (Python) — Canva's AI image tool was unavailable (disabled by team admin) at build time.
+- Layout/PDF: Python + reportlab (`gen_book.py`), full-bleed images with a high-contrast cream
+  text band, minimum 0.4in margin from every trim edge.
+- Cover: Pillow + reportlab, wraparound front/spine/back at computed dimensions (see
+  `cover-brief.md`).
+- Build script preserved at `gen_book.py` for reproducibility.

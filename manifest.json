@@ -25,5 +25,14 @@
     "page_count": 26,
     "image_count": 0,
     "status": "needs-illustrations (Canva AI image tool disabled by team admin this run; see metadata.md)"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Ollie the Otter's Big Smile Day",
+    "theme": "first dentist visit / social-emotional learning (first experiences, self-soothing, pride)",
+    "folder": "books/2026-12-23-ollie-the-otters-big-smile-day",
+    "page_count": 26,
+    "image_count": 26,
+    "status": "ready-for-review"
   }
 ]
