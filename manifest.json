@@ -34,5 +34,14 @@
     "page_count": 26,
     "image_count": 26,
     "status": "ready-for-review"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Nina the Hedgehog and the Jar of Stars",
+    "theme": "fear of the dark / nighttime courage (bedtime, self-soothing, curiosity)",
+    "folder": "books/2026-12-24-nina-the-hedgehog-and-the-jar-of-stars",
+    "page_count": 26,
+    "image_count": 0,
+    "status": "needs-illustrations (Canva AI image tool disabled by team admin this run; see metadata.md)"
   }
 ]
